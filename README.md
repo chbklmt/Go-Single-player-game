@@ -37,8 +37,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/chbklmt/go-ai-battle.git
-cd go-ai-battle
+git clone https://github.com/chbklmt/Go-Single-player-game.git
+cd Go-Single-player-game
 
 # 安装依赖
 pip install -r requirements.txt
@@ -137,8 +137,8 @@ A local Go AI battle application built with Python + Pygame, featuring a modern 
 
 ```bash
 # Clone repository
-git clone https://github.com/chbklmt/go-ai-battle.git
-cd go-ai-battle
+git clone https://github.com/chbklmt/Go-Single-player-game.git
+cd Go-Single-player-game
 
 # Install dependencies
 pip install -r requirements.txt
